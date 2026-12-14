@@ -1,9 +1,9 @@
 {
   "period": {
-    "start": "2025-12-07",
-    "end": "2026-12-07"
+    "start": "2025-12-14",
+    "end": "2026-12-14"
   },
-  "generated_at": "2026-12-07T12:17:13.351932+00:00",
+  "generated_at": "2026-12-14T18:05:52.800531+00:00",
   "total_repo_count": 71,
   "repos": [
     {
@@ -26,7 +26,7 @@
       "url": "https://github.com/CivicActions/guidebook",
       "description": "The home of policies and guidelines that make up CivicActions",
       "errors": [],
-      "total_commit_count": 156,
+      "total_commit_count": 157,
       "commits_per_week": {
         "2026-W31": 6,
         "2025-W49": 3,
@@ -39,7 +39,6 @@
         "2026-W08": 5,
         "2025-W51": 8,
         "2026-W09": 3,
-        "2025-W48": 2,
         "2026-W02": 2,
         "2026-W04": 2,
         "2026-W06": 3,
@@ -74,7 +73,8 @@
         "2026-W36": 2,
         "2026-W39": 5,
         "2026-W45": 1,
-        "2026-W47": 1
+        "2026-W47": 1,
+        "2026-W48": 3
       },
       "contributors": [
         {
@@ -130,7 +130,7 @@
           "name": "dmundra",
           "location": null,
           "company": "@CivicActions + personal projects",
-          "commit_count": 27,
+          "commit_count": 26,
           "is_new": false
         },
         {
@@ -144,7 +144,7 @@
           "name": "dependabot[bot]",
           "location": null,
           "company": null,
-          "commit_count": 100,
+          "commit_count": 102,
           "is_new": false
         }
       ],
@@ -152,7 +152,7 @@
       "stargazers_count": 22,
       "watchers_count": 26,
       "forks_count": 58,
-      "merged_pr_count": 138,
+      "merged_pr_count": 139,
       "data_complete": true
     },
     {
@@ -220,24 +220,14 @@
       "url": "https://github.com/CivicActions/project-settings",
       "description": "Adds support for multiple environment shell/PHP variables and secrets manager platform interactions ",
       "errors": [],
-      "total_commit_count": 4,
-      "commits_per_week": {
-        "2025-W48": 4
-      },
-      "contributors": [
-        {
-          "name": "kducharm",
-          "location": null,
-          "company": "CivicActions",
-          "commit_count": 4,
-          "is_new": false
-        }
-      ],
-      "committer_count": 1,
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
       "stargazers_count": 1,
       "watchers_count": 51,
       "forks_count": 1,
-      "merged_pr_count": 2,
+      "merged_pr_count": 0,
       "data_complete": true
     },
     {
@@ -301,7 +291,7 @@
       "url": "https://github.com/CivicActions/accessibility",
       "description": "CivicActions Accessibility Site: A collection of resources about digital accessibility and how it aligns with open source, CivicTech and Digital Transformation.",
       "errors": [],
-      "total_commit_count": 77,
+      "total_commit_count": 76,
       "commits_per_week": {
         "2026-W23": 1,
         "2026-W30": 4,
@@ -328,8 +318,7 @@
         "2026-W35": 3,
         "2026-W39": 3,
         "2026-W43": 1,
-        "2026-W47": 6,
-        "2025-W48": 1
+        "2026-W47": 6
       },
       "contributors": [
         {
@@ -343,7 +332,7 @@
           "name": "dmundra",
           "location": null,
           "company": "@CivicActions + personal projects",
-          "commit_count": 7,
+          "commit_count": 6,
           "is_new": false
         }
       ],
@@ -351,7 +340,7 @@
       "stargazers_count": 34,
       "watchers_count": 39,
       "forks_count": 15,
-      "merged_pr_count": 74,
+      "merged_pr_count": 73,
       "data_complete": true
     },
     {
@@ -367,106 +356,6 @@
       "watchers_count": 4,
       "forks_count": 5,
       "merged_pr_count": 0,
-      "data_complete": true
-    },
-    {
-      "name": "civicactions-homesite",
-      "url": "https://github.com/CivicActions/civicactions-homesite",
-      "description": "CivicActions Homesite redesign ",
-      "errors": [],
-      "total_commit_count": 78,
-      "commits_per_week": {
-        "2026-W36": 2,
-        "2026-W10": 26,
-        "2026-W07": 3,
-        "2026-W37": 2,
-        "2026-W06": 13,
-        "2026-W09": 4,
-        "2026-W12": 3,
-        "2025-W49": 2,
-        "2026-W05": 14,
-        "2026-W30": 2,
-        "2026-W19": 3,
-        "2026-W23": 1,
-        "2026-W33": 3
-      },
-      "contributors": [
-        {
-          "name": "aaronpava",
-          "location": "Bend, OR",
-          "company": "CivicActions",
-          "commit_count": 1,
-          "is_new": true
-        },
-        {
-          "name": "ajoseph0",
-          "location": null,
-          "company": null,
-          "commit_count": 1,
-          "is_new": true
-        },
-        {
-          "name": "alanna-blinn",
-          "location": null,
-          "company": "CivicActions",
-          "commit_count": 1,
-          "is_new": true
-        },
-        {
-          "name": "qjac",
-          "location": "Minneapolis, MN",
-          "company": null,
-          "commit_count": 2,
-          "is_new": true
-        },
-        {
-          "name": "maggiewachs",
-          "location": "Bedford, NH",
-          "company": "CivicActions",
-          "commit_count": 6,
-          "is_new": true
-        },
-        {
-          "name": "marissaleighfox",
-          "location": null,
-          "company": null,
-          "commit_count": 1,
-          "is_new": false
-        },
-        {
-          "name": "mgifford",
-          "location": "Ottawa, Canada",
-          "company": "@CivicActions ",
-          "commit_count": 7,
-          "is_new": false
-        },
-        {
-          "name": "alex9000",
-          "location": "San Francisco",
-          "company": null,
-          "commit_count": 31,
-          "is_new": false
-        },
-        {
-          "name": "TheBoatyMcBoatFace",
-          "location": "Arlington, VA",
-          "company": "@CivicActions",
-          "commit_count": 17,
-          "is_new": false
-        },
-        {
-          "name": "grugnog",
-          "location": "Oregon, US",
-          "company": "CivicActions",
-          "commit_count": 11,
-          "is_new": false
-        }
-      ],
-      "committer_count": 10,
-      "stargazers_count": 3,
-      "watchers_count": 35,
-      "forks_count": 3,
-      "merged_pr_count": 27,
       "data_complete": true
     },
     {
@@ -1303,19 +1192,11 @@
       "url": "https://github.com/CivicActions/git-for-designers",
       "description": null,
       "errors": [],
-      "total_commit_count": 14,
+      "total_commit_count": 10,
       "commits_per_week": {
-        "2025-W48": 4,
         "2026-W00": 10
       },
       "contributors": [
-        {
-          "name": "dmundra",
-          "location": null,
-          "company": "@CivicActions + personal projects",
-          "commit_count": 4,
-          "is_new": false
-        },
         {
           "name": "adriancooke",
           "location": "Middletown",
@@ -1324,7 +1205,7 @@
           "is_new": false
         }
       ],
-      "committer_count": 2,
+      "committer_count": 1,
       "stargazers_count": 1,
       "watchers_count": 1,
       "forks_count": 4,
@@ -1444,14 +1325,13 @@
       "url": "https://github.com/CivicActions/SOO-Wizard",
       "description": "Help will the generation of a Statement of Objectives (SOO)",
       "errors": [],
-      "total_commit_count": 59,
+      "total_commit_count": 56,
       "commits_per_week": {
         "2026-W08": 1,
         "2026-W17": 1,
         "2026-W37": 1,
         "2026-W09": 2,
         "2026-W21": 4,
-        "2025-W48": 3,
         "2025-W49": 19,
         "2025-W50": 3,
         "2025-W51": 4,
@@ -1469,7 +1349,7 @@
           "name": "mgifford",
           "location": "Ottawa, Canada",
           "company": "@CivicActions ",
-          "commit_count": 51,
+          "commit_count": 48,
           "is_new": false
         }
       ],
@@ -1891,13 +1771,12 @@
       "url": "https://github.com/CivicActions/axiom-corpus",
       "description": "Legal source corpus for statutes, regulations, guidance, manuals, and policy documents",
       "errors": [],
-      "total_commit_count": 1596,
+      "total_commit_count": 1562,
       "commits_per_week": {
         "2026-W18": 50,
         "2026-W21": 19,
         "2026-W27": 622,
         "2026-W28": 173,
-        "2025-W48": 34,
         "2025-W50": 3,
         "2025-W51": 217,
         "2026-W05": 5,
@@ -1949,8 +1828,8 @@
           "name": "claude",
           "location": null,
           "company": "@anthropics",
-          "commit_count": 360,
-          "is_new": true
+          "commit_count": 343,
+          "is_new": false
         },
         {
           "name": "PavelMakarchuk",
@@ -1963,8 +1842,8 @@
           "name": "MaxGhenis",
           "location": "Washington, DC",
           "company": "@PolicyEngine",
-          "commit_count": 853,
-          "is_new": true
+          "commit_count": 836,
+          "is_new": false
         }
       ],
       "committer_count": 7,
@@ -1977,20 +1856,21 @@
     {
       "name": "civicactions",
       "url": "https://github.com/CivicActions/civicactions",
-      "description": "Alpha: CivicActions content hub and home site",
+      "description": "CivicActions content hub and home site",
       "errors": [],
-      "total_commit_count": 462,
+      "total_commit_count": 483,
       "commits_per_week": {
-        "2026-W47": 18,
+        "2026-W47": 28,
         "2026-W36": 28,
         "2026-W38": 31,
-        "2026-W42": 153,
-        "2026-W43": 33,
-        "2026-W45": 49,
-        "2026-W46": 14,
         "2026-W39": 40,
         "2026-W40": 47,
+        "2026-W42": 153,
+        "2026-W43": 33,
         "2026-W44": 20,
+        "2026-W45": 49,
+        "2026-W48": 11,
+        "2026-W46": 14,
         "2026-W37": 20,
         "2026-W34": 7,
         "2026-W35": 2
@@ -2004,17 +1884,17 @@
           "is_new": true
         },
         {
-          "name": "dependabot[bot]",
-          "location": null,
-          "company": null,
-          "commit_count": 17,
-          "is_new": true
-        },
-        {
           "name": "qjac",
           "location": "Minneapolis, MN",
           "company": null,
-          "commit_count": 18,
+          "commit_count": 19,
+          "is_new": true
+        },
+        {
+          "name": "dependabot[bot]",
+          "location": null,
+          "company": null,
+          "commit_count": 19,
           "is_new": true
         },
         {
@@ -2035,14 +1915,14 @@
           "name": "grugnog",
           "location": "Oregon, US",
           "company": "CivicActions",
-          "commit_count": 105,
+          "commit_count": 106,
           "is_new": true
         },
         {
           "name": "jerseycheese",
           "location": "Virginia Beach, VA",
           "company": "@CivicActions ",
-          "commit_count": 115,
+          "commit_count": 123,
           "is_new": true
         }
       ],
@@ -2050,7 +1930,7 @@
       "stargazers_count": 0,
       "watchers_count": 0,
       "forks_count": 0,
-      "merged_pr_count": 123,
+      "merged_pr_count": 129,
       "data_complete": true
     },
     {
@@ -2110,13 +1990,14 @@
       "url": "https://github.com/CivicActions/keychain-cli",
       "description": "A small, security-focused CLI for storing and retrieving secrets in the macOS Keychain",
       "errors": [],
-      "total_commit_count": 75,
+      "total_commit_count": 78,
       "commits_per_week": {
         "2026-W45": 9,
         "2026-W39": 28,
         "2026-W43": 6,
         "2026-W47": 14,
         "2026-W46": 1,
+        "2026-W48": 3,
         "2026-W36": 2,
         "2026-W37": 6,
         "2026-W38": 5,
@@ -2139,17 +2020,17 @@
           "is_new": true
         },
         {
-          "name": "dependabot[bot]",
-          "location": null,
-          "company": null,
-          "commit_count": 8,
-          "is_new": true
-        },
-        {
           "name": "claude",
           "location": null,
           "company": "@anthropics",
           "commit_count": 10,
+          "is_new": true
+        },
+        {
+          "name": "dependabot[bot]",
+          "location": null,
+          "company": null,
+          "commit_count": 11,
           "is_new": true
         },
         {
@@ -2171,7 +2052,7 @@
       "stargazers_count": 2,
       "watchers_count": 0,
       "forks_count": 0,
-      "merged_pr_count": 31,
+      "merged_pr_count": 34,
       "data_complete": true
     },
     {
@@ -2255,6 +2136,23 @@
       "forks_count": 0,
       "merged_pr_count": 0,
       "data_complete": true
+    },
+    {
+      "name": "project-deliverables-to-public-assets",
+      "url": "https://github.com/CivicActions/project-deliverables-to-public-assets",
+      "description": "Florida DrupalCamp and DrupalCon Orlando talk materials",
+      "errors": [
+        "Error getting stats for project-deliverables-to-public-assets: HTTP 204"
+      ],
+      "total_commit_count": 0,
+      "commits_per_week": {},
+      "contributors": [],
+      "committer_count": 0,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "forks_count": 0,
+      "merged_pr_count": 0,
+      "data_complete": false
     }
   ],
   "top_repos_by_commits": [
@@ -2267,6 +2165,6 @@
     "training",
     "cypress-tests",
     "ca-jekyll-vanilla",
-    "civicactions-homesite"
+    "keychain-cli"
   ]
 }
