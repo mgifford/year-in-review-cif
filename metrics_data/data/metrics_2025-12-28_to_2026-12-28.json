@@ -1,9 +1,9 @@
 {
   "period": {
-    "start": "2025-12-21",
-    "end": "2026-12-21"
+    "start": "2025-12-28",
+    "end": "2026-12-28"
   },
-  "generated_at": "2026-12-21T09:51:11.661551+00:00",
+  "generated_at": "2026-12-28T10:30:35.441773+00:00",
   "total_repo_count": 71,
   "repos": [
     {
@@ -35,6 +35,7 @@
         "2026-W32": 3,
         "2026-W40": 3,
         "2026-W43": 3,
+        "2026-W50": 1,
         "2026-W08": 5,
         "2025-W51": 8,
         "2026-W09": 3,
@@ -52,7 +53,6 @@
         "2026-W46": 2,
         "2026-W49": 5,
         "2026-W18": 3,
-        "2025-W50": 1,
         "2026-W00": 3,
         "2026-W01": 1,
         "2026-W03": 3,
@@ -102,7 +102,7 @@
           "name": "openprivacy",
           "location": "Pittsburgh, PA",
           "company": "@CivicActions",
-          "commit_count": 6,
+          "commit_count": 7,
           "is_new": false
         },
         {
@@ -137,7 +137,7 @@
           "name": "dependabot[bot]",
           "location": null,
           "company": null,
-          "commit_count": 103,
+          "commit_count": 102,
           "is_new": false
         }
       ],
@@ -1225,10 +1225,9 @@
       "url": "https://github.com/CivicActions/design-and-research",
       "description": "CivicActions' Design, Content, and Research Practice Area",
       "errors": [],
-      "total_commit_count": 53,
+      "total_commit_count": 52,
       "commits_per_week": {
         "2025-W51": 1,
-        "2025-W50": 1,
         "2026-W01": 28,
         "2026-W02": 3,
         "2026-W03": 19,
@@ -1246,7 +1245,7 @@
           "name": "jennawaszak",
           "location": "Georgia",
           "company": "CivicActions",
-          "commit_count": 52,
+          "commit_count": 51,
           "is_new": false
         }
       ],
@@ -1317,14 +1316,13 @@
       "url": "https://github.com/CivicActions/SOO-Wizard",
       "description": "Help will the generation of a Statement of Objectives (SOO)",
       "errors": [],
-      "total_commit_count": 37,
+      "total_commit_count": 34,
       "commits_per_week": {
         "2026-W08": 1,
         "2026-W17": 1,
         "2026-W37": 1,
         "2026-W09": 2,
         "2026-W21": 4,
-        "2025-W50": 3,
         "2025-W51": 4,
         "2026-W00": 21
       },
@@ -1340,7 +1338,7 @@
           "name": "mgifford",
           "location": "Ottawa, Canada",
           "company": "@CivicActions ",
-          "commit_count": 29,
+          "commit_count": 26,
           "is_new": false
         }
       ],
@@ -1356,9 +1354,8 @@
       "url": "https://github.com/CivicActions/m2py",
       "description": "MUMPS to Python code translator",
       "errors": [],
-      "total_commit_count": 728,
+      "total_commit_count": 706,
       "commits_per_week": {
-        "2025-W50": 22,
         "2025-W51": 46,
         "2026-W00": 113,
         "2026-W01": 137,
@@ -1377,7 +1374,7 @@
           "name": "grugnog",
           "location": "Oregon, US",
           "company": "CivicActions",
-          "commit_count": 728,
+          "commit_count": 706,
           "is_new": false
         }
       ],
@@ -1761,13 +1758,12 @@
       "url": "https://github.com/CivicActions/axiom-corpus",
       "description": "Legal source corpus for statutes, regulations, guidance, manuals, and policy documents",
       "errors": [],
-      "total_commit_count": 1562,
+      "total_commit_count": 1559,
       "commits_per_week": {
         "2026-W18": 50,
         "2026-W21": 19,
         "2026-W27": 622,
         "2026-W28": 173,
-        "2025-W50": 3,
         "2025-W51": 217,
         "2026-W05": 5,
         "2026-W08": 4,
@@ -1818,7 +1814,7 @@
           "name": "claude",
           "location": null,
           "company": "@anthropics",
-          "commit_count": 343,
+          "commit_count": 342,
           "is_new": false
         },
         {
@@ -1832,7 +1828,7 @@
           "name": "MaxGhenis",
           "location": "Washington, DC",
           "company": "@PolicyEngine",
-          "commit_count": 836,
+          "commit_count": 834,
           "is_new": false
         }
       ],
@@ -1848,7 +1844,7 @@
       "url": "https://github.com/CivicActions/civicactions",
       "description": "CivicActions content hub and home site",
       "errors": [],
-      "total_commit_count": 485,
+      "total_commit_count": 499,
       "commits_per_week": {
         "2026-W47": 28,
         "2026-W36": 28,
@@ -1864,7 +1860,8 @@
         "2026-W37": 20,
         "2026-W34": 7,
         "2026-W35": 2,
-        "2026-W49": 2
+        "2026-W49": 2,
+        "2026-W50": 14
       },
       "contributors": [
         {
@@ -1913,7 +1910,7 @@
           "name": "jerseycheese",
           "location": "Virginia Beach, VA",
           "company": "@CivicActions ",
-          "commit_count": 124,
+          "commit_count": 131,
           "is_new": true
         }
       ],
@@ -1921,7 +1918,7 @@
       "stargazers_count": 0,
       "watchers_count": 0,
       "forks_count": 0,
-      "merged_pr_count": 130,
+      "merged_pr_count": 131,
       "data_complete": true
     },
     {
@@ -1981,15 +1978,16 @@
       "url": "https://github.com/CivicActions/keychain-cli",
       "description": "A small, security-focused CLI for storing and retrieving secrets in the macOS Keychain",
       "errors": [],
-      "total_commit_count": 80,
+      "total_commit_count": 83,
       "commits_per_week": {
         "2026-W45": 9,
         "2026-W39": 28,
         "2026-W43": 6,
         "2026-W47": 14,
+        "2026-W49": 3,
         "2026-W46": 1,
         "2026-W48": 3,
-        "2026-W49": 2,
+        "2026-W50": 2,
         "2026-W36": 2,
         "2026-W37": 6,
         "2026-W38": 5,
@@ -2008,7 +2006,7 @@
           "name": "civicactions-release-automation[bot]",
           "location": null,
           "company": null,
-          "commit_count": 3,
+          "commit_count": 4,
           "is_new": true
         },
         {
@@ -2022,7 +2020,7 @@
           "name": "dependabot[bot]",
           "location": null,
           "company": null,
-          "commit_count": 12,
+          "commit_count": 14,
           "is_new": true
         },
         {
@@ -2044,7 +2042,7 @@
       "stargazers_count": 2,
       "watchers_count": 0,
       "forks_count": 0,
-      "merged_pr_count": 36,
+      "merged_pr_count": 39,
       "data_complete": true
     },
     {
@@ -2155,8 +2153,8 @@
     "thresher",
     "ai-runbook-jh",
     "training",
+    "keychain-cli",
     "cypress-tests",
-    "ca-jekyll-vanilla",
-    "keychain-cli"
+    "ca-jekyll-vanilla"
   ]
 }
